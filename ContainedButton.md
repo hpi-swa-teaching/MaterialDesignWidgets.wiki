@@ -6,9 +6,11 @@ This will show the default ContainedButton.
 To create a basic custom MDContainedButton you might want to use something like the following:
 ```smalltalk
 MDContainedButton new
-    text: 'Button Text';
+    text: 'Change my color';
     backgroundColor: '#2196F3';
-    openInHand.
+    target: [ self backgroundColor: Color blue ];
+    actionSelector: #value;
+    openInHand
 ```
 
 ## Customizing a MDContainedButton
