@@ -31,3 +31,5 @@ MDContainedButton new
     actionSelector: #value;
     openInHand
 ```
+
+## Customising a MDDialog
