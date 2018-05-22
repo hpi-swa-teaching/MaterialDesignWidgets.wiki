@@ -1,4 +1,4 @@
-# MDDialog
+#### `class MDDialog`
 
 You can create a dialog by simply calling `MDDialog new openInHand`.
 This will show a dialog without any content. 
