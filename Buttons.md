@@ -1,5 +1,7 @@
 #### `class MDButton`
 
+> Use MDButton's subclasses instead of the MDButton class to stick to the Material Design Guidelines easily
+
 ## Button wide methods
 
 * `target: anObject` set the target the message `actionSelector` will be send to
