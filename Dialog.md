@@ -10,3 +10,20 @@ MDDialog new
     text: 'This will reset your device to its default factory settings.';
     openInHand.
 ```
+This will also create two buttons at the bottom of the dialog.
+By clicking on `Cancel` the dialog automatically closes itself.
+
+To open the dialog when a special event happens (e.g. a Click-Event) you might want to use the following code:
+```smalltalk
+| dialog button |
+dialog := MDDialog new
+    title: 'Reset settings?';
+    text: 'This will reset your device to its default factory settings.';
+    yourself.
+
+MDContainedButton new 
+    text: 'Open Dialog';
+    target: [ dialog open ];
+    actionSelector: #value;
+    openInHand
+```
