@@ -13,7 +13,11 @@ MDDialog new
 This will also create two buttons at the bottom of the dialog.
 By clicking on `Cancel` the dialog automatically closes itself.
 
-To open the dialog when a special event happens (e.g. a Click-Event) you might want to use the following code:
+## Opening a Dialog
+`MDDialog` has a method for opening itself `open` and one for closing `close`.
+
+A typical use case would be opening a custom dialog when a special event happens (e.g. a Click-Event).
+Therefore you might want to use the following code:
 ```smalltalk
 | dialog button |
 dialog := MDDialog new
