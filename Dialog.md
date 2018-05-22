@@ -19,7 +19,7 @@ By clicking on `Cancel` the dialog automatically closes itself.
 A typical use case would be opening a custom dialog when a special event happens (e.g. a Click-Event).
 Therefore you might want to use the following code:
 ```smalltalk
-| dialog button |
+| dialog |
 dialog := MDDialog new
     title: 'Reset settings?';
     text: 'This will reset your device to its default factory settings.';
