@@ -1,6 +1,6 @@
 ## Components
 
-* [Buttons](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Buttos)
+* [Buttons](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Buttons)
   * [TextButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/TextButton)
   * [OutlinedButton]()
   * [ContainedButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/ContainedButton)
