@@ -6,8 +6,10 @@ This will show the default TextButton.
 To create a basic custom MDTextButton you might want to use something like the following:
 ```smalltalk
 MDTextButton new
-    text: 'Button Text';
+    text: 'Change my text';
     textColor: '#2196F3';
+    target: [ self text: 'Text changed' ];
+    actionSelector: #value;
     openInHand.
 ```
 
