@@ -41,8 +41,10 @@ MDContainedButton new
 * `dismissOnBackgroundClick: aBoolean` close the dialog when clicking on background `default: true`
 * `open` open the dialog
 * `close` close the dialog
+
 * `positiveText: aString` set the positive button's text
-* `negativeText: aString` set the negative button's text
 * `onPositive: aBlock` set the block which will be evaluated when positive button is clicked
-* `onNegative: aBlock` set the block which will be evaluated when negative button is clicked
+
 * `showNegative: aBoolean` define whether the negative button should be shown or not `default: false`
+* `negativeText: aString` set the negative button's text
+* `onNegative: aBlock` set the block which will be evaluated when negative button is clicked
