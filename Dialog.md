@@ -23,6 +23,9 @@ Therefore you might want to use the following code:
 dialog := MDDialog new
     title: 'Reset settings?';
     content: 'This will reset your device to its default factory settings.';
+    positiveText: 'Accept';
+    negativeText: 'Cancel';
+    showNegative: true;
     yourself.
 
 MDContainedButton new 
@@ -34,17 +37,25 @@ MDContainedButton new
 
 ## Customizing a MDDialog
 
+##### General
 * `title: aString` set the title of the dialog
 * `text: aString` set the body text of the dialog
 * `content: aStringOrSymbol` set the body of the dialog
+
+##### Dismissing Dialogs
 * `autoDismiss: aBoolean` close the dialog when clicking positive button `default: true`
 * `dismissOnBackgroundClick: aBoolean` close the dialog when clicking on background `default: true`
+
+##### Open and Close
 * `open` open the dialog
 * `close` close the dialog
+
+##### Positive Button
 
 * `positiveText: aString` set the positive button's text
 * `onPositive: aBlock` set the block which will be evaluated when positive button is clicked
 
+##### Negative Button
 * `showNegative: aBoolean` define whether the negative button should be shown or not `default: false`
 * `negativeText: aString` set the negative button's text
 * `onNegative: aBlock` set the block which will be evaluated when negative button is clicked
