@@ -6,8 +6,9 @@ This will show a dialog without any content.
 To create a basic MDDialog you might want to use something like the following:
 ```smalltalk
 MDDialog new
-    title: 'Reset settings?';
-    text: 'This will reset your device to its default factory settings.';
+    title: 'Basic Dialog';
+    text: 'This is just a basic dialog.';
+    positiveText: 'OK';
     openInHand.
 ```
 This will also create two buttons at the bottom of the dialog.
