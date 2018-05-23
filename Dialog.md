@@ -36,3 +36,12 @@ MDContainedButton new
 
 * `title: aString` set the title of the dialog
 * `text: aString` set the body text of the dialog
+* `content: aStringOrSymbol` set the body of the dialog
+* `autoDismiss: aBoolean` close the dialog when clicking positive button `default: true`
+* `dismissOnBackgroundClick: aBoolean` close the dialog when clicking on background `default: true`
+* `open` open the dialog
+* `close` close the dialog
+* `positiveText: aString` set the positive button's text
+* `negativeText: aString` set the negative button's text
+* `onPositive: aBlock` set the block which will be evaluated when positive button is clicked
+* `onNegative: aBlock` set the block which will be evaluated when negative button is clicked
