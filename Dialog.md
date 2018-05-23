@@ -45,3 +45,4 @@ MDContainedButton new
 * `negativeText: aString` set the negative button's text
 * `onPositive: aBlock` set the block which will be evaluated when positive button is clicked
 * `onNegative: aBlock` set the block which will be evaluated when negative button is clicked
+* `showNegative: aBoolean` define whether the negative button should be shown or not
