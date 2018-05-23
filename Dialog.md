@@ -32,7 +32,7 @@ MDContainedButton new
     openInHand
 ```
 
-## Customising a MDDialog
+## Customizing a MDDialog
 
 * `title: aString` set the title of the dialog
 * `text: aString` set the body text of the dialog
