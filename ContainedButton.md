@@ -17,8 +17,8 @@ MDContainedButton new
 
 ##### Appearance
 * `text: aString` set the button's text
-* `textColor: anObject` set the text's color (accepts `aString` or `aColor`)
-* `backgroundColor: anObject` set the background color (accepts `aString` or `aColor`)
+* `textColor: aStringOrColor` set the text's color
+* `backgroundColor: aStringOrColor` set the background color
 
 ##### Actions
 * `target: anObject` set the target the message `actionSelector` will be send to
