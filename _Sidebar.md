@@ -6,3 +6,8 @@
   * [ContainedButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/ContainedButton)
   * [FloatingActionButton]()
 * [Dialogs](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Dialog)
+
+
+## Developers
+
+* [How to write Tests]()
