@@ -1,6 +1,6 @@
 ## Creating Mock Objects for Rendering Tests
 
-For storing a mock object of a specific MDWidget we created a method that helps you with that.
+For storing a mock object of a specific MDWidget we created a method that helps you dealing with that.
 Have a look at the following code snippet.
 
 ```smalltalk
