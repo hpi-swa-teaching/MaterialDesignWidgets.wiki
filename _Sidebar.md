@@ -8,6 +8,6 @@
 * [Dialogs](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Dialog)
 
 
-## Developers
+## For Developers
 
-* [How to write Tests]()
+* [How to write Tests](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/How-to-write-Tests)
