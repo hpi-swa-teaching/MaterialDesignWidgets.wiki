@@ -48,3 +48,12 @@ We highly recommend to add a big buffer to the average or maximum duration. For 
 
 After figuring out the right factor add it to the `Dictionary` in `MDRenderingPerformanceTest maxRenderingDurationFactor` on class side.
 > Notice that the first key is a Symbol representing the current test case and the key of the nested Dictionary is  the actual class you are testing.
+
+The actual test-method is as short as:
+```smalltalk
+testDisableRenderingPerformance
+    | renderer |
+    Transcript show: Character cr asString, 'Disable Rendering Performance', Character cr.
+    renderer := MDRenderingTest new.
+    renderer disableTestWith: (self renderingPerformanceCheckBlockFor: #disabled withRenderer: renderer)
+```
