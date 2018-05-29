@@ -44,5 +44,7 @@ Because the actual rendering time depends highly on the system you have, we intr
 
 We highly recommend to add a big buffer to the average or maximum duration. For the OutlinedButton in the disable rendering test we for example use `0.3` instead of `0.08` or `0.13` as the `maxRenderingDurationFactor`.
 
+> If a huge amount of the performance tests do not pass on your machine, you might want to reset your device-specific RTU by executing `MDRenderingPerformanceTest renderingTimeUnit: nil`.
+
 After figuring out the right factor add it to the `Dictionary` in `MDRenderingPerformanceTest maxRenderingDurationFactor` on class side.
 > Notice that the first key is a Symbol representing the current test case and the key of the nested Dictionary is  the actual class you are testing.
