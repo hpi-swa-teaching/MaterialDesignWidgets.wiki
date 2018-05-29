@@ -42,7 +42,7 @@ Average duration: 12.0ms (0.08 RTU)
 ```
 Because the actual rendering time depends highly on the system you have, we introduced the RenderingTimeUnit (RTU) . The intent was to compromise those big differences.
 
-We highly recommend to add a big buffer to the average or maximum duration. For the OutlinedButton in the disable rendering test we for example use `0.3` instead of `0.13` as the `maxRenderingDurationFactor`.
+We highly recommend to add a big buffer to the average or maximum duration. For the OutlinedButton in the disable rendering test we for example use `0.3` instead of `0.08` or `0.13` as the `maxRenderingDurationFactor`.
 
 After figuring out the right factor add it to the `Dictionary` in `MDRenderingPerformanceTest maxRenderingDurationFactor` on class side.
 > Notice that the first key is a Symbol representing the current test case and the key of the nested Dictionary is  the actual class you are testing.
