@@ -14,3 +14,35 @@ It will then create a method on class-side of `MDRenderingTest` in the category 
 > Remember to set the attributes you want to write the test method for before calling the storing method.
 
 > You also should add a short comment at the top of the created mock-object method to help others understand what kind of mock object is returned and which attributes were set
+
+
+## Writing Performance Rendering Tests
+
+The hard part when writing rendering performance tests is figuring out the `maxRenderingDurationFactor` for that test and every single `MDWidget` one want to test.
+Therefore we provide a method to help you determining that factor.
+
+First of all open the `Transcript` by executing `Transcript open`.
+Then you have to create the widget you want to test the rendering performance for. 
+So you want to execute something like the following: 
+```smalltalk
+aMDWidget := MDOutlinedButton new.
+aMDWidget disable.
+
+MDRenderingPerformanceTest calculateAvgMaxAndMinRenderingTime: aMDWidget
+```
+> `MDRenderingPerformanceTest calculateAvgMaxAndMinRenderingTime` will render the widget `100` times, so be aware of executing that taking some time.
+After a short moment you will see some like the following on the Transcript:
+```
+-----------------------------------
+Rendering Test for MDOutlinedButton
+Minumum duration: 11.0ms (0.08 RTU)
+Maximum duration: 19.0ms (0.13 RTU)
+Average duration: 12.0ms (0.08 RTU)
+-----------------------------------
+```
+Because the actual rendering time depends highly on the system you have, we introduced the RenderingTimeUnit (RTU) . The intent was to compromise those big differences.
+
+We highly recommend to add a big buffer to the average or maximum duration. For the OutlinedButton in the disable rendering test we for example use `0.3` instead of `0.13` as the `maxRenderingDurationFactor`.
+
+After figuring out the right factor add it to the `Dictionary` in `MDRenderingPerformanceTest maxRenderingDurationFactor` on class side.
+> Notice that the first key is a Symbol representing the current test case and the key of the nested Dictionary is  the actual class you are testing.
