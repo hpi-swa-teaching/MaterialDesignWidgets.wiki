@@ -1,0 +1,3 @@
+```smalltalk
+self emit
+´´´
