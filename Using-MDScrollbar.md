@@ -1,3 +1,0 @@
-```smalltalk
-self emit
-´´´
