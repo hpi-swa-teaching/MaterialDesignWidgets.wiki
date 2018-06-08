@@ -20,3 +20,9 @@ or just call
 ```smalltalk
 MDBasicListExample new openInHand
 ```
+
+
+## Customizing a MDList
+
+* `showDividers: aBoolean` define whether the list should contain dividers or not
+* `addListItem: aMDListItem` add a item to the bottom of the list
