@@ -2,9 +2,9 @@
 
 * [Buttons](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Buttons)
   * [TextButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/TextButton)
-  * [OutlinedButton]()
+  * [OutlinedButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/OutlinedButton)
   * [ContainedButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/ContainedButton)
-  * [FloatingActionButton]()
+  * [FloatingActionButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/FloatingActionButton)
 * [Dialogs](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Dialog)
 * [Lists](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Lists)
 
