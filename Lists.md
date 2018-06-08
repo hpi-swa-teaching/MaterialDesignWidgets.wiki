@@ -6,7 +6,7 @@ This will show a list without any content.
 To create a basic MDList you might want to use something like the following:
 ```smalltalk
 | list |
-list := MDDialog new.
+list := MDList new.
 1 to: 20 do: [ :each |
     | item |
     item := MDListItem newOnList: list.
@@ -15,4 +15,8 @@ list := MDDialog new.
 	text: 'ListItem ', each;
 	yourself)].
 list openInHand
+```
+or just call
+```smalltalk
+MDBasicListExample new openInHand
 ```
