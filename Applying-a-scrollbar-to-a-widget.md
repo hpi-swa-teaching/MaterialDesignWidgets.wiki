@@ -1,7 +1,7 @@
 #### `class MDScrollableWidget`
 
 
-> #### Method to override: `contentHeight`
+> #### Methods to override: `contentHeight`, `maxScrollDelta`
 
 
 To apply a scrollbar to a widget let it inherit from `MDScrollableWidget`.
@@ -21,7 +21,7 @@ contentHeight
 
     ^ self listItems size * (self class listItemHeight + self class defaultListItemPadding)
 
-## 
+
 maxScrollDelta
 
     | maxScrollDelta |
