@@ -22,6 +22,6 @@ MDTextButton new
 ##### Actions
 * `target: anObject` set the target the message `actionSelector` will be send to
 * `actionSelector: aSymbolOrString` set the message which will be send to `target`
-* `arguments: aCollection` set the arguments for the message `actionSelector` which be send to `target`
+* `arguments: aCollection` set the arguments for the message `actionSelector` to be send to `target`
 * `enable` makes the button clickable `default`
 * `disable` prevents the button from being clicked
