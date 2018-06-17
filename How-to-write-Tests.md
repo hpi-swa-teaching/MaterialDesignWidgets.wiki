@@ -18,8 +18,8 @@ It will then create a method on class-side of `MDRenderingTest` in the category 
 
 ## Writing Performance Rendering Tests
 
-The hard part when writing rendering performance tests is figuring out the `maxRenderingDurationFactor` for that test and every single `MDWidget` one want to test.
-Therefore we provide a method to help you determining that factor.
+The hard part when writing rendering performance tests is figuring out the `maxRenderingDurationFactor` for that test and every single `MDWidget` one you want to test.
+Therefor we provide a method to help you determine that factor.
 
 First of all open the `Transcript` by executing `Transcript open`.
 Then you have to create the widget you want to test the rendering performance for. 
