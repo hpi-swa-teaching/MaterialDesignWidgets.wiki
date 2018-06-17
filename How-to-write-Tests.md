@@ -30,8 +30,8 @@ aMDWidget disable.
 
 MDRenderingPerformanceTest calculateAvgMaxAndMinRenderingTime: aMDWidget
 ```
-> `MDRenderingPerformanceTest calculateAvgMaxAndMinRenderingTime` will render the widget `100` times, so be aware of executing that taking some time.
-After a short moment you will see some like the following on the Transcript:
+> `MDRenderingPerformanceTest calculateAvgMaxAndMinRenderingTime` will render the widget `100` times, so be aware that executing it will take some time.
+After a short moment you will see something like the following on the Transcript:
 ```
 -----------------------------------
 Rendering Test for MDOutlinedButton
