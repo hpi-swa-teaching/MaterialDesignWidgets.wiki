@@ -26,3 +26,4 @@ MDBasicListExample new openInHand
 
 * `showDividers: aBoolean` define whether the list should contain dividers or not
 * `addListItem: aMDListItem` add a item to the bottom of the list
+* `filterList: aString` manually filter the list
