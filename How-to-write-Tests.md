@@ -61,9 +61,8 @@ After figuring out the right factor add it to the `Dictionary` in `MDRenderingPe
 
 The actual test-method in `MDRenderingPerformanceTest` is as short as:
 ```smalltalk
-testDisableRenderingPerformance
-    | renderer |
-    Transcript show: Character cr asString, 'Disable Rendering Performance', Character cr.
-    renderer := MDRenderingTest new.
-    renderer disableTestWith: (self renderingPerformanceCheckBlockFor: #disabled withRenderer: renderer)
+_testEnabledRenderingPerformance
+
+	Transcript show: Character cr asString, 'Enabled Rendering Performance ', self class, Character cr.
+	(self renderingPerformanceCheckBlockFor: #enabled) value: self enabledWidget
 ```
