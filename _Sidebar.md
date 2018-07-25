@@ -7,6 +7,7 @@
   * [FloatingActionButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/FloatingActionButton)
 * [Dialogs](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Dialog)
 * [Lists](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Lists)
+* [ToolBuilder](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/ToolBuilder)
 
 
 ## For Developers
