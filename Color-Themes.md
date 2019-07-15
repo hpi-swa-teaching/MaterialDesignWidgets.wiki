@@ -28,6 +28,18 @@ The colors above are only for background of cards. Usually you want to have text
 
 # How are Color Themes used in the project?
 
+We have build a MDColorTheme class. Objects of that class provide all of the colors above so that widgets can grabb their color from a theme. As a class variable we saved a theme as the currently used theme. Also we provided default values that result in a well thought color scheme. 
+
+The official colors weren't enought for our use case so we had to implement two new ones. 
+
+**Disabled Color**
+
+...Sometimes buttons get disabled because their functions doesn't make sense in a certain context. To make sure the user sees that a button is not usable at the time, it should change it's color. That's what the disabled color is for.
+
+### Divider Color
+
+In lists the list items should be visibly separated from each other. These separators must have a color.
+
 # Code snippets
 
 ## Displaying the current theme
