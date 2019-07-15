@@ -1,6 +1,6 @@
 # What are Color Themes?
 
-Color Themes define which colors are used by an application. Therefore several colors are defined. To see the Guidelines, click [here](https://material.io/design/color/the-color-system.html).
+Color Themes define which colors are used by an application. Therefore several colors are defined. To see the Guidelines, click [here](https://material.io/design/color/the-color-system.html) .
 
 ## Primary Color
 
