@@ -29,3 +29,9 @@ The colors above are only for background of cards. Usually you want to have text
 # How are Color Themes used in the project?
 
 # Code snippets
+
+## Displaying the current theme
+
+```smalltalk
+MDColorTheme currentTheme showColors.
+```
