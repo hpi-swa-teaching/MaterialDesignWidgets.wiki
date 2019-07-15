@@ -40,15 +40,15 @@ MDColorTheme currentTheme showColors.
 
 The order in which the colors are displayed is:
 
-1.) The dark variants of the primary color
-2.) The primary color
-3.) The light variants of the primary color
-4.) The dark variants of the secondary color
-5.) The secondary color
-6.) The light variants of the secondary color
-7.) The error color
-8.) The disabled color
-9.) The divider color
-10.) the surface color
-11.) the background color
-12.) the text color options
+1. The dark variants of the primary color
+2. The primary color
+3. The light variants of the primary color
+4. The dark variants of the secondary color
+5. The secondary color
+6. The light variants of the secondary color
+7. The error color
+8. The disabled color
+9. The divider color
+10. The surface color
+11. The background color
+12. The text color options
