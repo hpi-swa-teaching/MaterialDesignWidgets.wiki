@@ -44,7 +44,7 @@ In lists the list items should be visibly separated from each other. These separ
 
 ## Displaying the current theme
 
-Execute this code to see all currenty set colors of the color theme:
+Execute this code to see all colors of the currently set color theme:
 
 ```smalltalk
 MDColorTheme currentTheme showColors.
@@ -69,6 +69,8 @@ The order in which the colors are displayed is:
 
 ### Changing the current theme to a custom one
 
+To change the current theme we first have to instantiate a new theme. Then its values can be changed for our liking. Finally the current theme is set to be the one we just made.
+
 ```smalltalk
 theme := MDColorTheme new.
 
@@ -79,12 +81,10 @@ theme errorColor: (Color fromString: 'ad1457').
 MDColorTheme currentTheme: theme
 ```
 
-So first we instantiate a new theme. Then its values can be changed for our liking. Finally the current theme is set to be the one we just made.
-
 ### Changing the current theme back to the default
+
+A theme gets the default values when it is instantiated. Therefor we just need to instantiate a new one and set the current theme to be that instantiated theme to change the current theme back to the default. 
 
 ```smalltalk
 MDColorTheme currentTheme: MDColorTheme new.
 ```
-
-A theme gets the default values when it is instantiated. Therefor we just need to instantiate a new one and set the current theme to be that instantiated theme. 
