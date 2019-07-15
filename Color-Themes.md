@@ -34,11 +34,13 @@ The official colors weren't enought for our use case so we had to implement two 
 
 **Disabled Color**
 
-... Sometimes buttons get disabled because their functions doesn't make sense in a certain context. To make sure the user sees that a button is not usable at the time, it should change it's color. That's what the disabled color is for. ...
+> Sometimes buttons get disabled because their functions doesn't make sense in a certain context. 
+> To make sure the user sees that a button is not usable at the time, it should change it's color. 
+> That's what the disabled color is for. ...
 
-### Divider Color
+**Divider Color**
 
-In lists the list items should be visibly separated from each other. These separators must have a color.
+> In lists the list items should be visibly separated from each other. These separators must have a color.
 
 # Code snippets
 
