@@ -12,11 +12,19 @@ The secondary color is used for certain accents in the design. Buttons for examp
 
 ## Background Color
 
+The background color is the color of the applications background. It must not be mixed up with the surface color
+
 ## Surface Color
+
+Material Design applications persist of cards which are displayed on top of a background. So these cards need a background color too. That's where the surface color has it's place.
 
 ## Error Color
 
+Sometimes it is necessary to notify about something being wrong. A simple card wouldn't be meaningful enough. So the error color is used as an emphasis for such a need.
+
 ## On Colors
+
+The colors above are only for background of cards. Usually you want to have text written on those cards. So for every color there is an "onColor". On colors must have a decent contrast so that the text is readable. For further information about visual contrast see the web content accessibility guidelines. The guideline for contrast can be found at "WCAG 2.0: 1.4.3 - Contrast".
 
 # How are Color Themes used in the project?
 
