@@ -64,3 +64,27 @@ The order in which the colors are displayed is:
 10. The surface color
 11. The background color
 12. The text color options
+
+## Changing the current theme
+
+### Changing the current theme to a custom one
+
+```smalltalk
+theme := MDColorTheme new.
+
+theme primaryColor: (Color fromString: '009688').
+theme secondaryColor: (Color fromString: 'ffc107').
+theme errorColor: (Color fromString: 'ad1457').
+
+MDColorTheme currentTheme: theme
+```
+
+So first we instantiate a new theme. Then its values can be changed for our liking. Finally the current theme is set to be the one we just made.
+
+### Changing the current theme back to the default
+
+```smalltalk
+MDColorTheme currentTheme: MDColorTheme new.
+```
+
+A theme gets the default values when it is instantiated. Therefor we just need to instantiate a new one and set the current theme to be that instantiated theme. 
