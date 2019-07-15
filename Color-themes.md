@@ -1,12 +1,5 @@
-To see a color theme execute the following code:
+# What are Color Themes?
 
-    theme := MDColorTheme new.
+# How are Color Themes used in the project?
 
-    allVariants := theme primaryColorDarkVariants.
-    theme primaryColorLightVariants do: [:each | allVariants add: each].
-    allVariants add: theme primaryColor.
-    theme secondaryColorDarkVariants do: [:each | allVariants add: each].
-    allVariants add: theme secondaryColor.
-    theme secondaryColorLightVariants do: [:each | allVariants add: each].
-
-    Color showColors: allVariants.
+# Code snippets
