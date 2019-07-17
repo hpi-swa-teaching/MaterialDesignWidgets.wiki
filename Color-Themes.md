@@ -83,7 +83,7 @@ MDColorTheme currentTheme: theme
 
 ### Changing the current theme back to the default
 
-A theme gets the default values when it is instantiated. Therefor we just need to instantiate a new one and set the current theme to be that instantiated theme to change the current theme back to the default. 
+A theme gets the default values when it is instantiated. Therefore we just need to instantiate a new one and set the current theme to be that instantiated theme to change the current theme back to the default. 
 
 ```smalltalk
 MDColorTheme currentTheme: MDColorTheme new.
