@@ -8,7 +8,7 @@
 * [Dialogs](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Dialog)
 * [Lists](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Lists)
 * [ToolBuilder](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/ToolBuilder)
-* [ColorThemes] (https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Color-Themes)
+* [ColorThemes](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Color-Themes)
 
 
 ## For Developers
