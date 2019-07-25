@@ -1,3 +1,5 @@
+[[images/BrowserWireframe.png]]
+
 ## Layout
 
 The Material Browser for Squeak consists of four major sections:
