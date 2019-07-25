@@ -1,1 +1,1 @@
-Welcome to the SWT18-Project-13 (Material Design) wiki!
+Welcome to the SWT-Project Material Design wiki!
