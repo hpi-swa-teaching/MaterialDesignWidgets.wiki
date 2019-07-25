@@ -14,4 +14,9 @@ The Material Browser for Squeak consists of four major sections:
 
 ## Behaviour Changes
 
-Compared to the Squeak Browser, the Material Browser Design is missing the "?" button usually found to the right of the "instance/class" switcher. This change was made on purpose and should be implemented according to the design example. 
+Compared to the Squeak Browser, the Material Browser Design is missing the "?" button usually found to the right of the "instance/class" switcher. This change was made on purpose and should be implemented according to the design example. The functionality of this "?" is used to the dropdown menu which switches between source, documentation, etc. for methods. The "?"-Button in Squeak cycles between the following:
+- **definition**: this is similar to the source code of a method. Since the dropdown menu does not do anything while viewing a classes information, the definition can be shown if "source" is selected in the dropdown menu
+- **comment**: this is similar to the documentation of a method. This should be shown if "documentation" is selected in the dropdown menu.
+- **hierarchy view**: this matches none of the options in the dropdown menu. An additional option should be added to the dropdown menu (as shown in the design example above). This option could be greyed out when a method is selected.
+
+
