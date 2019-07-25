@@ -4,7 +4,7 @@
 
 The Material Browser for Squeak consists of four major sections:
 - **Window Section**:
-  + **Status Bar**: includes icons for "collapse", "", "close". The "MDWindow" class should be responsible for delivering this design. Note that "MDWindow" should use material icons for those actions as specified by the design example above. The status bar should use a darker variation of the primary color. See [Color Themes](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Color-Themes) for more information
+  + **Status Bar/System Bar**: includes icons for "collapse", "", "close". The "MDWindow" class should be responsible for delivering this design. Note that "MDWindow" should use material icons for those actions as specified by the design example above. The status bar should use a darker variation of the primary color. See [Color Themes](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Color-Themes) for more information
   + **App Bar/Toolbar**: The App Bar (also called "Toolbar") includes the menu interaction as a sandwich menu. 
 - **Browser section**: _Note that the gaps between the lists should be visually subtle_
   + **Package List**
