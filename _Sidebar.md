@@ -1,5 +1,6 @@
 ## Components
 
+* [Overview](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Component-vverview)
 * [Browser Design Guidelines](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Squeak-Browser-in-Material-Design)
 * [Buttons](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Buttons)
   * [TextButton](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/TextButton)
