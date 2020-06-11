@@ -106,6 +106,7 @@
 | Text button with icon      |   🟢    |          |
 | Toggle buttons             |   🔴    |          |
 
+- `MDIconButton` is also available
 - `MDButton`:
   - should use primary color by default
   - `textDisabledAlpha` wrong
