@@ -1,6 +1,7 @@
 ## Creating Mock Objects for `MDPixelBasedTestCase` Tests
 
 ### Adding a new mock object
+
 For storing a mock object of a specific MDWidget we created a method that helps you deal with that.
 Have a look at the following code snippet:
 
@@ -20,6 +21,7 @@ Do not forget to specify the test in `MDTextButtonTest tests`. You may simply ad
 
 
 ### Updating mock objects
+
 For an existing mock object you may just call `MDTextButtonTest updateEnabledMockObject` instead of following the steps above.
 > But handle this method as well as `updateAllMockObjects` with care!
 

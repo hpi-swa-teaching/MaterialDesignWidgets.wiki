@@ -1,12 +1,11 @@
 #### `class MDScrollableWidget`
 
-
-> #### Methods to override: `contentHeight`, `maxScrollDelta`
-
+> Methods to override: `contentHeight`, `maxScrollDelta`
 
 To apply a scrollbar to a widget let it inherit from `MDScrollableWidget`.
 
-`MDScrollableWidget` handles mouse wheel events and calls
+`MDScrollableWidget` handles mouse wheel events and calls:
+
 * `scrollUp: aNumber`
 * `scrollDown: aNumber`
 
@@ -26,6 +25,6 @@ maxScrollDelta
     | maxScrollDelta |
     maxScrollDelta := self listItems size - ((self height / (self class listItemHeight + self listItemPadding)) floor).
     maxScrollDelta := (self class listItemHeight + self listItemPadding) * maxScrollDelta - self listItemPadding.
-	
+
     ^ maxScrollDelta
 ```
