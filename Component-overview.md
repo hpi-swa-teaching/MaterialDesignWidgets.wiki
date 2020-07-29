@@ -19,7 +19,7 @@
 | [Navigation rail](#navigation-rail)                                |   🔴    |                                                         |
 | [Pickers](#pickers)                                                |   🔴    |                                                         |
 | [Progress indicators](#progress-indicators)                        |   🔴    |                                                         |
-| [Selection controls](#selection-controls)                          |   🔴    |                                                         |
+| [Selection controls](#selection-controls)                          |   🟠    | `MDCheckbox`                                            |
 | [Sheets: bottom](#sheets-bottom)                                   |   🔴    |                                                         |
 | [Sheets: side](#sheets-side)                                       |   🔴    |                                                         |
 | [Sliders](#sliders)                                                |   🔴    |                                                         |
@@ -79,17 +79,14 @@
 [Spec](https://material.io/components/backdrop)
 
 
-
 ## Banners
 
 [Spec](https://material.io/components/banners)
 
 
-
 ## Bottom navigation
 
 [Spec](https://material.io/components/bottom-navigation)
-
 
 
 ## Buttons
@@ -110,11 +107,8 @@
 - `MDButton`:
   - should use primary color by default
   - `textDisabledAlpha` wrong
-  - `textProperty:` unused (overwritten in `MDMenuButton`)
-  - `checkToggled`: use guard clause
   - `calculateWidthByText`: use `hasIcon`, `hasIconRight`
   - `defaultPadding`: only applies horizontally -> better name?
-  - `updateIconColor:`
 
 
 ## Buttons: floating action button
@@ -136,17 +130,14 @@
 [Spec](https://material.io/components/cards)
 
 
-
 ## Chips
 
 [Spec](https://material.io/components/chips)
 
 
-
 ## Data tables
 
 [Spec](https://material.io/components/data-tables)
-
 
 
 ## Dialogs
@@ -171,7 +162,6 @@
 ## Image lists
 
 [Spec](https://material.io/components/image-lists)
-
 
 
 ## Lists
@@ -231,17 +221,14 @@
   - `deleteAllRipples` call `removeRipples` (on items)
 
 
-
 ## Navigation drawer
 
 [Spec](https://material.io/components/navigation-drawer)
 
 
-
 ## Navigation rail
 
 [Spec](https://material.io/components/navigation-rail)
-
 
 
 ## Pickers
@@ -259,11 +246,15 @@
 [Spec](https://material.io/components/progress-indicators)
 
 
-
 ## Selection controls
 
 [Spec](https://material.io/components/selection-controls)
 
+| Feature       | Status | Comments               |
+| :------------ | :----: | :--------------------- |
+| Checkboxes    |   🟡    | No indeterminate state |
+| Radio buttons |   🔴    |                        |
+| Switches      |   🔴    |                        |
 
 
 ## Sheets: bottom
@@ -271,11 +262,9 @@
 [Spec](https://material.io/components/sheets-bottom)
 
 
-
 ## Sheets: side
 
 [Spec](https://material.io/components/sheets-side)
-
 
 
 ## Sliders
@@ -283,11 +272,9 @@
 [Spec](https://material.io/components/sliders)
 
 
-
 ## Snackbars
 
 [Spec](https://material.io/components/snackbars)
-
 
 
 ## Tabs
@@ -295,11 +282,9 @@
 [Spec](https://material.io/components/tabs)
 
 
-
 ## Text fields
 
 [Spec](https://material.io/components/text-fields)
-
 
 
 ## Tooltips
