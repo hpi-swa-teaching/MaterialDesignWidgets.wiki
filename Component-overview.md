@@ -36,19 +36,6 @@
 > |   🟠   | Lots missing |
 > |   🔴   | Missing      |
 
-<!--
-🟢🟡🟠🔴
-| Feature | Status | Comments |
-| :------ | :----: | :------- |
-|         |        |          |
-|         |        |          |
-|         |        |          |
-|         |        |          |
-|         |        |          |
-
-- 
--->
-
 
 ## App bars: bottom
 
