@@ -10,7 +10,7 @@
 | [Cards](#cards)                                                    |   🔴    |                                                         |
 | [Chips](#chips)                                                    |   🔴    |                                                         |
 | [Data tables](#data-tables)                                        |   🔴    |                                                         |
-| [Dialogs](#dialogs)                                                |        | `MDDialog`                                              |
+| [Dialogs](#dialogs)                                                |   🟡    | `MDDialog`                                              |
 | [Dividers](#dividers)                                              |   🟡    | `MDDivider`                                             |
 | [Image lists](#image-lists)                                        |   🔴    |                                                         |
 | [Lists](#lists)                                                    |   🟠    | `MDList`, `MDListItem`                                  |
@@ -25,7 +25,7 @@
 | [Sliders](#sliders)                                                |   🔴    |                                                         |
 | [Snackbars](#snackbars)                                            |   🔴    |                                                         |
 | [Tabs](#tabs)                                                      |   🔴    |                                                         |
-| [Text fields](#text-fields)                                        |        | `MD`                                                    |
+| [Text fields](#text-fields)                                        |   🟡    | `MDTextField`, `MDMultiLineField`, `MDTextArea`         |
 | [Tooltips](#tooltips)                                              |   🔴    |                                                         |
 
 
@@ -143,6 +143,13 @@
 ## Dialogs
 
 [Spec](https://material.io/components/dialogs)
+
+| Feature             | Status | Comments                                     |
+| :------------------ | :----: | :------------------------------------------- |
+| Alert Dialog        |   🟢    | Customize buttons and content to your liking |
+| Simple Dialog       |   🟡    | Customize buttons and content to your liking |
+| Confirmation Dialog |   🟢    | Customize buttons and content to your liking |
+| Full-screen dialog  |   🔴    |                                              |
 
 
 ## Dividers
@@ -285,6 +292,15 @@
 ## Text fields
 
 [Spec](https://material.io/components/text-fields)
+
+| Feature                            | Status | Comments                     |
+| :--------------------------------- | :----: | :--------------------------- |
+| Filled text field                  |   🟢    |                              |
+| Outlined text field                |   🔴    |                              |
+| Input type: Single line text field |   🟢    | `MDTextField`                |
+| Input type: Multi-line text field  |   🟢    | `MDMultiLineField`           |
+| Input type: Text area              |   🟢    | `MDTextArea`                 |
+| Input type: Read-only fields       |   🔴    | state disabled isn't handled |
 
 
 ## Tooltips
