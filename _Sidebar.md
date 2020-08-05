@@ -18,3 +18,4 @@
 * [Coding Standards](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Coding-Standards)
 * [How to write Tests](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/How-to-write-Tests)
 * [Applying a scrollbar to a widget](https://github.com/hpi-swa-teaching/SWT18-Project-13/wiki/Applying-a-scrollbar-to-a-widget)
+* [Problems with CI](https://github.com/hpi-swa-teaching/MaterialDesignWidgets/wiki/Problems-with-CI)
