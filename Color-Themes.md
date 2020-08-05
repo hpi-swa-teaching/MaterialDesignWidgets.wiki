@@ -66,6 +66,8 @@ The order in which the colors are displayed is:
 
 ## Changing the current theme
 
+You can modify the current theme in the `MDThemeConfigurationWindow` (open it via `MDThemeConfigurationWindow new openInWorld`). Or change it directly from code:
+
 ### Changing the current theme to a custom one
 
 To change the current theme we first have to instantiate a new theme. Then its values can be changed for our liking. Finally the current theme is set to be the one we just made.
